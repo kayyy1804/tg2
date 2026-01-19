@@ -1,0 +1,8 @@
+bil = int(input("angka woi:"))
+
+if bil % 2 == 0:
+    print(bil,"y genep")
+else:
+    print(bil,"y ganjil")
+
+print("kode dr codespace")
